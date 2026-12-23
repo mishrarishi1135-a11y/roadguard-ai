@@ -1,0 +1,35 @@
+[project]
+name = "roadguard-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Anuj Mishra", email = "mishrarishi1135@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "catboost>=1.2.10",
+    "fastapi>=0.168.4",
+    "google-genai>=3.12.0",
+    "joblib>=1.6.0",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+    "shap>=0.54.1",
+    "streamlit>=1.69.0",
+    "uvicorn[standard]>=0.58.0",
+    "xgboost>=3.5.0",
+]
+
+[project.scripts]
+roadguard-ai = "roadguard_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"

@@ -1,0 +1,26 @@
+# Dta Handling and Math
+pandas
+numpy
+
+# machine learning and Boosting models
+scikit-learn
+catboost
+lightgbm
+xgboost
+optuna
+joblib
+
+# Explainable AI and Plots
+shap
+matplotlib
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
+
+# frontend UI and Free Gemini API
+streamlit
+google-genai

@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+*.pyc
+
+# Secrets (API Keys)
+.env
+
+# OS / VS Code
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large datasets and logs
+data/*.csv
+*.log
