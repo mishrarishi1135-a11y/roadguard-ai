@@ -1,11 +1,15 @@
 import io
+import os
 from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 import requests
 import streamlit as st
 
-API_BASE_URL = "http://127.0.0.1:8000"
+try:
+    API_BASE_URL = st.secrets["API_BASE_URL"]
+except Exception:
+    API_BASE_URL = os.getenv("API_BASE_URL","http://127.0.0.1:8000")
 OUTPUT_DIR = Path("outputs")
 
 st.set_page_config(
