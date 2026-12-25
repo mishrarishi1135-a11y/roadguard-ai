@@ -45,7 +45,7 @@ st.markdown(
 
 def call_predict(payload: dict) -> dict | None:
     try:
-        res = requests.post(f"{API_BASE_URL}/predict", json=payload, timeout=15)
+        res = requests.post(f"{API_BASE_URL}/predict", json=payload, timeout=60)
         res.raise_for_status()
         return res.json()
     except Exception as exc:
